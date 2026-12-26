@@ -1,5 +1,7 @@
 # 🐍 Python in 60 Days
 
+The course now has **61 days**. We split one long lesson into two. Day 61 includes the finished quiz and graduation.
+
 One short video every day: **one small idea + one small exercise**.
 🛠 = mini project · 🏁 = final project · 🎁 = bonus day
 
@@ -73,7 +75,7 @@ You need: **Python** + **VS Code** (we install them together on Day 1).
 | | **Phase 7: Classes** | |
 | 52 | Classes and objects | A Book class |
 | 53 | `__init__` and attributes | A Person with a name and age |
-| 54 | Methods and `self` | Deposit and withdraw |
+| 54 | Methods and `self` | Teach Pashmak the cat to sleep |
 | 55 | Inheritance | Student extends Person |
 | 56 | 🛠 Bank account class | — |
 | | **Phase 8: Finish like a pro** | |
@@ -90,6 +92,8 @@ After the course: **Python Level 2** (regex, generators, decorators, web scrapin
 <div dir="rtl">
 
 # 🐍 پایتون در 60 روز
+
+یکی از درس‌های طولانی رو دو قسمت کردیم، برای همین دوره **۶۱ روز** شده. روز آخر بازی پرسش‌وپاسخ رو کامل می‌کنیم و جشن پایان دوره می‌گیریم.
 
 هر روز یک ویدیوی کوتاه: **یک ایده‌ی کوچک + یک تمرین کوچک**.
 🛠 = پروژه‌ی کوچک · 🏁 = پروژه‌ی نهایی · 🎁 = روز بونوس
@@ -164,7 +168,7 @@ After the course: **Python Level 2** (regex, generators, decorators, web scrapin
 | | **بخش 7: کلاس‌ها** | |
 | 52 | کلاس و شیء | کلاس کتاب |
 | 53 | ⁦`__init__`⁩ و ویژگی‌ها | کلاس آدم با اسم و سن |
-| 54 | متدها و ⁦`self`⁩ | واریز و برداشت |
+| 54 | متدها و ⁦`self`⁩ | به پشمک یاد بده بخوابه |
 | 55 | ارث‌بری | دانش‌آموز از آدم ارث می‌بره |
 | 56 | 🛠 کلاس حساب بانکی | — |
 | | **بخش 8: پایان حرفه‌ای** | |
