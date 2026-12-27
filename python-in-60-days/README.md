@@ -76,7 +76,7 @@ You need: **Python** + **VS Code** (we install them together on Day 1).
 | 52 | Classes and objects | A Book class |
 | 53 | `__init__` and attributes | A Person with a name and age |
 | 54 | Methods and `self` | Teach Pashmak the cat to sleep |
-| 55 | Inheritance | Student extends Person |
+| 55 | Inheritance | Pashmak and Hapu share `eat` |
 | 56 | 🛠 Bank account class | — |
 | | **Phase 8: Finish like a pro** | |
 | 57 | Clean code: names, docstrings, type hints | Clean up one of your old projects |
@@ -169,7 +169,7 @@ After the course: **Python Level 2** (regex, generators, decorators, web scrapin
 | 52 | کلاس و شیء | کلاس کتاب |
 | 53 | ⁦`__init__`⁩ و ویژگی‌ها | کلاس آدم با اسم و سن |
 | 54 | متدها و ⁦`self`⁩ | به پشمک یاد بده بخوابه |
-| 55 | ارث‌بری | دانش‌آموز از آدم ارث می‌بره |
+| 55 | ارث‌بری | پشمک و هاپو غذا خوردن رو به ارث می‌برن |
 | 56 | 🛠 کلاس حساب بانکی | — |
 | | **بخش 8: پایان حرفه‌ای** | |
 | 57 | کد تمیز: اسم‌ها، ⁦`docstring`⁩ و ⁦`type hint`⁩ | یکی از پروژه‌های قدیمی‌ات رو تمیز کن |
