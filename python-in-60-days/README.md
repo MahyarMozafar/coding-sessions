@@ -79,7 +79,7 @@ You need: **Python** + **VS Code** (we install them together on Day 1).
 | 55 | Inheritance | Pashmak and Hapu share `eat` |
 | 56 | 🛠 Bank account class | What happens if you withdraw the last 70? |
 | | **Phase 8: Finish like a pro** | |
-| 57 | Clean code: names, docstrings, type hints | Clean up one of your old projects |
+| 57 | Clean code: names, docstrings, type hints | What does `area(5, 4)` return? Then write `perimeter` |
 | 58 | 🏁 Quiz game 1: questions saved in JSON | — |
 | 59 | 🏁 Quiz game 2: the game loop and the score | — |
 | 60 | 🏁 Quiz game 3: high scores saved to a file | — |
@@ -172,7 +172,7 @@ After the course: **Python Level 2** (regex, generators, decorators, web scrapin
 | 55 | ارث‌بری | پشمک و هاپو غذا خوردن رو به ارث می‌برن |
 | 56 | 🛠 کلاس حساب بانکی | اگه ۷۰ تومن آخر رو برداری چی می‌شه؟ |
 | | **بخش 8: پایان حرفه‌ای** | |
-| 57 | کد تمیز: اسم‌ها، ⁦`docstring`⁩ و ⁦`type hint`⁩ | یکی از پروژه‌های قدیمی‌ات رو تمیز کن |
+| 57 | کد تمیز: اسم‌ها، ⁦`docstring`⁩ و ⁦`type hint`⁩ | مساحت مستطیل ۵ در ۴ رو حساب کن و تابع محیط رو بنویس |
 | 58 | 🏁 بازی کوییز 1: سؤال‌ها در ⁦`JSON`⁩ | — |
 | 59 | 🏁 بازی کوییز 2: حلقه‌ی بازی و امتیاز | — |
 | 60 | 🏁 بازی کوییز 3: رکوردها در فایل | — |
