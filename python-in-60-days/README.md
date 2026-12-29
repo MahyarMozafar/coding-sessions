@@ -81,7 +81,7 @@ You need: **Python** + **VS Code** (we install them together on Day 1).
 | | **Phase 8: Finish like a pro** | |
 | 57 | Clean code: names, docstrings, type hints | What does `area(5, 4)` return? Then write `perimeter` |
 | 58 | 🏁 Quiz game 1: questions saved in JSON | Add `3*5` and look up its answer |
-| 59 | 🏁 Quiz game 2: the game loop and the score | — |
+| 59 | 🏁 Quiz game 2: the game loop and the score | Give two points for each correct answer |
 | 60 | 🏁 Quiz game 3: high scores saved to a file | — |
 | 61 | 🎁 Bonus: the finished quiz game on GitHub + graduation: what you learned and what's next | — |
 
@@ -174,7 +174,7 @@ After the course: **Python Level 2** (regex, generators, decorators, web scrapin
 | | **بخش 8: پایان حرفه‌ای** | |
 | 57 | کد تمیز: اسم‌ها، ⁦`docstring`⁩ و ⁦`type hint`⁩ | مساحت مستطیل ۵ در ۴ رو حساب کن و تابع محیط رو بنویس |
 | 58 | 🏁 بازی کوییز 1: سؤال‌ها در ⁦`JSON`⁩ | سؤال ⁦`3*5`⁩ رو اضافه کن و جوابش رو از فایل بخون |
-| 59 | 🏁 بازی کوییز 2: حلقه‌ی بازی و امتیاز | — |
+| 59 | 🏁 بازی کوییز 2: حلقه‌ی بازی و امتیاز | به هر جواب درست دو امتیاز بده |
 | 60 | 🏁 بازی کوییز 3: رکوردها در فایل | — |
 | 61 | 🎁 بونوس: بازی کوییز کامل روی گیت‌هاب + جشن پایان: چی یاد گرفتی و قدم بعدی | — |
 
